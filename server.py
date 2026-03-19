@@ -32,10 +32,10 @@ PORT       = int(os.environ.get("PORT", 8080))
 HOST       = "0.0.0.0"
 HTML_FILE  = "saminathan-portfolio.html"
 DB_FILE    = "messages.db"
-GMAIL_USER = "saminathanmurugu2007@gmail.com"
-GMAIL_PASS = "jowq wcmn jfxz rxec"
-SMTP_HOST  = "smtp.gmail.com"
-SMTP_PORT  = 587
+GMAIL_USER = 
+GMAIL_PASS = 
+SMTP_HOST  = 
+SMTP_PORT  = 
 
 
 def init_db():
